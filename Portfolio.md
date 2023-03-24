@@ -1,11 +1,7 @@
-### Ville Tamminen's portfolio (2018 - 2023)
+# Ville Tamminen's portfolio (2018 - 2023)
 About myself:
 I am a game programming student and finishing my studies in 5th year. I am most familiar with C#, but I have also studied other programming languages, which are listed in below. I prefer Unity over Unreal Engine. I have worked in XAMK Game Studios as an intern during 2021.
 GitHub link: https://github.com/VilleTamminen?tab=repositories
-
-# h1 aaaaaaaaaa
-## h2 bbbbbbbbb
-### h3 cccccccccccc
 
 ## School projects/courses:
 •	Realtime secure data transaction between Unity and Firebase with user authentication project
@@ -32,7 +28,7 @@ GitHub link: https://github.com/VilleTamminen?tab=repositories
 During 2022 I wrote my thesis on how to make a combat hit detection system for 3D action role-playing games in Unity.
  
 ## Work experience:
-# Internship at Xamk Game Studios (5/2021 - 11/2021)
+### Internship at Xamk Game Studios (5/2021 - 11/2021)
 (Released) I was a game programmer intern at Xamk Game Studios. I worked in a team of 7 creating an outdoor mobile game for kids. My job was to program game's functionality with C# and to assemble the game scripts, art and data together in Unity. The game is called Cops&Robbers and it encourages kids to do outdoor activities in Kotkansaari, Kotka. In the game players complete tasks, which awards them rewards. Rewards are also earned from daily quests. Rewards unlock new cute characters. The game can be found in Google Play Store.
 Game's Google Play Store link: https://play.google.com/store/apps/details?id=com.XamkGamePortfolio.CopsAndRobbers 
 My work as a programmer:
@@ -60,12 +56,12 @@ Game screen: Mage tower is being modified.
 Github link: https://github.com/JaniRuots/CodingGame  (ownership moved to school admin)
  
 ## Game Jams:
-# Finnish Game Jam (2019)
+### Finnish Game Jam (2019)
 Made in team of 3 during Finnish Game Jam 2019. I was a C# Unity programmer. In the game player is a maki traveling in a forest solving small puzzles.
 
 ![image008](https://user-images.githubusercontent.com/48275871/227629312-38a20339-024b-4bc1-a1aa-2f12f1215b5c.png)  ![image009](https://user-images.githubusercontent.com/48275871/227629344-e65df6f8-bfe2-422b-8e3b-1cdaccd471c1.png)
 
-# Finnish Game Jam (2018)
+### Finnish Game Jam (2018)
 This was my first Game Jam. I was a C# Unity programmer. Team size was 8 and we had many programmers and artists. I didn't achieve much due to limited time but it was a good experience of working in a bigger team. Goal in the game is to go home while trying to keep anxiety meter low.
 
 ![image010](https://user-images.githubusercontent.com/48275871/227629393-8873545d-9fc2-48da-ac02-a583d310f14f.png)
