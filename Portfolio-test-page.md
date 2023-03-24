@@ -40,19 +40,8 @@ My work as a programmer:
 Code samples:
 [Portfolio with code samples](https://portfolio.xamk.fi/view/view.php?id=74260)
 Github link: https://github.com/JaniRuots/CopsNRobbersAR  (ownership moved to school admin)
-        
-1. Main menu.         
-![image001](https://user-images.githubusercontent.com/48275871/227628728-0bf0cb15-198e-4477-84e6-15554b597a05.jpg)
-2. Game map. 
-![image002](https://user-images.githubusercontent.com/48275871/227628761-53dbec95-b216-4ed0-a08b-8a9c9d5d3a9b.jpg)
-3. Task screen. 
-![image003](https://user-images.githubusercontent.com/48275871/227628787-30f4842f-7bac-48da-b5cd-c49d09a061ab.jpg)        
-4. Daily quests and collectibles. 
-![image004](https://user-images.githubusercontent.com/48275871/227628816-1909a8a5-64dd-4154-967c-2ba9be590801.jpg)
-5. Unlocked eagle character. 
-![image005](https://user-images.githubusercontent.com/48275871/227628833-c7b0f17e-daf7-45a1-b00c-a8d2bccfbd97.jpg)
-6.Locked wolf character.
-![image006](https://user-images.githubusercontent.com/48275871/227628851-32030875-c4b5-4b88-9ce3-b2401f7d02c7.jpg)
+               
+![image001](https://user-images.githubusercontent.com/48275871/227628728-0bf0cb15-198e-4477-84e6-15554b597a05.jpg) ![image002](https://user-images.githubusercontent.com/48275871/227628761-53dbec95-b216-4ed0-a08b-8a9c9d5d3a9b.jpg) ![image003](https://user-images.githubusercontent.com/48275871/227628787-30f4842f-7bac-48da-b5cd-c49d09a061ab.jpg) ![image004](https://user-images.githubusercontent.com/48275871/227628816-1909a8a5-64dd-4154-967c-2ba9be590801.jpg) ![image005](https://user-images.githubusercontent.com/48275871/227628833-c7b0f17e-daf7-45a1-b00c-a8d2bccfbd97.jpg) ![image006](https://user-images.githubusercontent.com/48275871/227628851-32030875-c4b5-4b88-9ce3-b2401f7d02c7.jpg)
  
 (Demo) After Cops&Robbers game, I moved onto another game project at this internship which is an educational coding game for kids. It is a tower defense game where player's can code towers to do better attacks. We managed to create a demo in little time we had left. Another team will continue development after us.
 My work as a programmer:
@@ -60,19 +49,20 @@ My work as a programmer:
 •	Interactive tutorial.
 •	other c# code.
  
+![image007](https://user-images.githubusercontent.com/48275871/227629238-b25a72da-9395-4f6c-b478-ec13e0be6769.jpg)
 Game screen: Mage tower is being modified.
 Github link: https://github.com/JaniRuots/CodingGame  (ownership moved to school admin)
  
-Game Jams:
-Finnish Game Jam (2019)
+## Game Jams:
+# Finnish Game Jam (2019)
 Made in team of 3 during Finnish Game Jam 2019. I was a C# Unity programmer. In the game player is a maki traveling in a forest solving small puzzles.
-  
- 
-Finnish Game Jam (2018)
+![image008](https://user-images.githubusercontent.com/48275871/227629312-38a20339-024b-4bc1-a1aa-2f12f1215b5c.png)  ![image009](https://user-images.githubusercontent.com/48275871/227629344-e65df6f8-bfe2-422b-8e3b-1cdaccd471c1.png)
+
+# Finnish Game Jam (2018)
 This was my first Game Jam. I was a C# Unity programmer. Team size was 8 and we had many programmers and artists. I didn't achieve much due to limited time but it was a good experience of working in a bigger team. Goal in the game is to go home while trying to keep anxiety meter low.
- 
- 
-Game Projects:
+![image010](https://user-images.githubusercontent.com/48275871/227629393-8873545d-9fc2-48da-ac02-a583d310f14f.png)
+
+## Game Projects:
 (Work in progress) Development halted for over a 1 year since other work took my time. My current project is a 3D fighting game with a focus on fighting mechanics and AI behavior trees. Developed in Unity, C#. Includes Sims-like building system that allows placing enemies on build spots.
 GitHub link: https://github.com/VilleTamminen/action-RPG (only scripts)
 Youtube showcase video links: https://www.youtube.com/watch?v=wxiT69sfPQI (newest)
@@ -82,9 +72,7 @@ https://youtu.be/_t0kPbKqzC0
  
 (2019-2020 discontinued) I have made an Angry birds game copy with C# on Unity in a team of 2. It has slingshot mechanism, different birds and 15+ levels. GitHub link: https://github.com/VilleTamminen/Angry-Birds
  
- 
 Blackhole bird sucks everything towards it.
- 
  
  
 Destruction with expansive birds and TNT.
