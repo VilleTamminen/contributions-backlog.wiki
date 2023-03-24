@@ -50,16 +50,19 @@ My work as a programmer:
 •	other c# code.
  
 ![image007](https://user-images.githubusercontent.com/48275871/227629238-b25a72da-9395-4f6c-b478-ec13e0be6769.jpg)
+
 Game screen: Mage tower is being modified.
 Github link: https://github.com/JaniRuots/CodingGame  (ownership moved to school admin)
  
 ## Game Jams:
 # Finnish Game Jam (2019)
 Made in team of 3 during Finnish Game Jam 2019. I was a C# Unity programmer. In the game player is a maki traveling in a forest solving small puzzles.
+
 ![image008](https://user-images.githubusercontent.com/48275871/227629312-38a20339-024b-4bc1-a1aa-2f12f1215b5c.png)  ![image009](https://user-images.githubusercontent.com/48275871/227629344-e65df6f8-bfe2-422b-8e3b-1cdaccd471c1.png)
 
 # Finnish Game Jam (2018)
 This was my first Game Jam. I was a C# Unity programmer. Team size was 8 and we had many programmers and artists. I didn't achieve much due to limited time but it was a good experience of working in a bigger team. Goal in the game is to go home while trying to keep anxiety meter low.
+
 ![image010](https://user-images.githubusercontent.com/48275871/227629393-8873545d-9fc2-48da-ac02-a583d310f14f.png)
 
 ## Game Projects:
@@ -67,31 +70,26 @@ This was my first Game Jam. I was a C# Unity programmer. Team size was 8 and we 
 GitHub link: https://github.com/VilleTamminen/action-RPG (only scripts)
 Youtube showcase video links: https://www.youtube.com/watch?v=wxiT69sfPQI (newest)
 https://youtu.be/_t0kPbKqzC0
-   
+
+![place enemies](https://user-images.githubusercontent.com/48275871/227629807-232cae02-1825-4cd2-abaf-b95d156c91f5.png) ![image012](https://user-images.githubusercontent.com/48275871/227629701-d650f1cd-58db-4839-803a-0266b68e95ab.png)
+
 (soldier models are not mine)
  
 (2019-2020 discontinued) I have made an Angry birds game copy with C# on Unity in a team of 2. It has slingshot mechanism, different birds and 15+ levels. GitHub link: https://github.com/VilleTamminen/Angry-Birds
  
-Blackhole bird sucks everything towards it.
+![image013](https://user-images.githubusercontent.com/48275871/227629884-43cb47f7-a65b-445f-9475-8f573b472c01.jpg) ![image014](https://user-images.githubusercontent.com/48275871/227629891-9d6464c2-ed5d-4a7f-b358-ef9a4e33ae97.jpg)
  
- 
-Destruction with expansive birds and TNT.
+![image015](https://user-images.githubusercontent.com/48275871/227629915-cfc5ce0e-f5e3-47ed-9db8-390186b1215d.jpg) ![image016](https://user-images.githubusercontent.com/48275871/227629927-54d61107-d08f-45b8-9ef3-2d9cad6de117.jpg) ![image017](https://user-images.githubusercontent.com/48275871/227629945-d9a99d19-f2f0-4332-8d8d-8a50048433f9.jpg)
  
 (2019 discontinued) I created a 2D space shooter game with C# code in Unity where you fight against endless alien waves. Player can pick up boosters which will give either special ammo, shields or invincibility. I also made my own music specifically for these levels. Game is not released because it is not balanced and optimised.
 GitHub link: https://github.com/VilleTamminen/Space-Shooter
  
-Space shooter level 1.
- 
-Space shooter level 2.
- 
-Different alien variations.
- 
-Boss battle.
- 
-Boss gradually becomes more red when it is on low health.
+![image018](https://user-images.githubusercontent.com/48275871/227630008-6536f5bd-a1dc-44dd-998c-da594d70bdf5.png)
+![image019](https://user-images.githubusercontent.com/48275871/227630013-d56c797c-f55a-4e3b-901d-f1a127b4e022.png)
+![image020](https://user-images.githubusercontent.com/48275871/227630018-5a37b2de-275a-4dc0-add8-2bdc7cd82b5a.png)
+![image021](https://user-images.githubusercontent.com/48275871/227630026-85d5a43a-ccd4-48b4-859e-7b7dc1c54dde.png)
+![image022](https://user-images.githubusercontent.com/48275871/227630043-805f45e3-1de2-4dcb-af3b-1ba0b3b1fc34.png)
  
 (2018 testing Unreal Engine) My first 3D platformer game on Unreal Engine 4 was done with Blueprint visual scripting. Main point was to explore and test Blueprint visual scripting possibilities. Player has double jumping and different movement mechanics. I created moving traps and checkpoint mechanism.
  
-Obstacle course.
- 
-Platforming stage.
+![image023](https://user-images.githubusercontent.com/48275871/227630069-89d88a1a-ec51-4cba-ade0-3947cd120446.png) ![image024](https://user-images.githubusercontent.com/48275871/227630080-9b592c6d-619c-44ae-99b5-da2b36009b17.png)
