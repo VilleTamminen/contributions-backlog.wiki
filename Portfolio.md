@@ -72,8 +72,8 @@ GitHub link: https://github.com/VilleTamminen/action-RPG (only scripts)
 Youtube showcase video links: https://www.youtube.com/watch?v=wxiT69sfPQI (newest)
 https://youtu.be/_t0kPbKqzC0
 
-<img src="https://user-images.githubusercontent.com/48275871/227629807-232cae02-1825-4cd2-abaf-b95d156c91f5.png" width=50% height=50%>
-![place enemies](https://user-images.githubusercontent.com/48275871/227629807-232cae02-1825-4cd2-abaf-b95d156c91f5.png) ![image012](https://user-images.githubusercontent.com/48275871/227629701-d650f1cd-58db-4839-803a-0266b68e95ab.png)
+<img src="https://user-images.githubusercontent.com/48275871/227629807-232cae02-1825-4cd2-abaf-b95d156c91f5.png" width=50% height=50%> 
+<img src="https://user-images.githubusercontent.com/48275871/227629701-d650f1cd-58db-4839-803a-0266b68e95ab.png" width=100% height=100%> 
 
 (soldier models are not mine)
  
