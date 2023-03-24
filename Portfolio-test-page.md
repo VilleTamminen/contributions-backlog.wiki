@@ -1,8 +1,8 @@
-Ville Tamminen's portfolio (2018 - 2023)
+### Ville Tamminen's portfolio (2018 - 2023)
 About myself:
 I am a game programming student and finishing my studies in 5th year. I am most familiar with C#, but I have also studied other programming languages, which are listed in below. I prefer Unity over Unreal Engine. I have worked in XAMK Game Studios as an intern during 2021.
 GitHub link: https://github.com/VilleTamminen?tab=repositories
-School projects/courses:
+## School projects/courses:
 •	Realtime secure data transaction between Unity and Firebase with user authentication project
 •	Game data save and load (JSON and Binary) in Unity project
 •	Online services (Ads and IAPs) in Unity with Firebase project
@@ -23,13 +23,13 @@ School projects/courses:
 •	Windows/Linux system course
 •	Professional English course
 •	Professional Swedish course
-Thesis https://www.theseus.fi/handle/10024/782725
+## Thesis https://www.theseus.fi/handle/10024/782725
 During 2022 I wrote my thesis on how to make a combat hit detection system for 3D action role-playing games in Unity.
  
-Work experience:
-Internship at Xamk Game Studios (5/2021 - 11/2021)
+## Work experience:
+# Internship at Xamk Game Studios (5/2021 - 11/2021)
 (Released) I was a game programmer intern at Xamk Game Studios. I worked in a team of 7 creating an outdoor mobile game for kids. My job was to program game's functionality with C# and to assemble the game scripts, art and data together in Unity. The game is called Cops&Robbers and it encourages kids to do outdoor activities in Kotkansaari, Kotka. In the game players complete tasks, which awards them rewards. Rewards are also earned from daily quests. Rewards unlock new cute characters. The game can be found in Google Play Store.
-Game's Google Play Store link: [https://play.google.com/store/apps/details?id=com.XamkGamePortfolio.CopsAndRobbers](https://play.google.com/store/apps/details?id=com.XamkGamePortfolio.CopsAndRobbers) 
+Game's Google Play Store link: https://play.google.com/store/apps/details?id=com.XamkGamePortfolio.CopsAndRobbers 
 My work as a programmer:
 •	Data handling (in-game tasks, location data, user data, rewards, other) in the game and uploading/downloading data from Firebase database.
 •	Daily quests.
@@ -41,9 +41,18 @@ Code samples:
 [Portfolio with code samples](https://portfolio.xamk.fi/view/view.php?id=74260)
 Github link: https://github.com/JaniRuots/CopsNRobbersAR  (ownership moved to school admin)
         
-1. Main menu.                            2. Game map.                            3. Task screen.
-         
- 4. Daily quests and collectibles.   5. Unlocked eagle character.      6.Locked wolf character.
+1. Main menu.         
+![image001](https://user-images.githubusercontent.com/48275871/227628728-0bf0cb15-198e-4477-84e6-15554b597a05.jpg)
+2. Game map. 
+![image002](https://user-images.githubusercontent.com/48275871/227628761-53dbec95-b216-4ed0-a08b-8a9c9d5d3a9b.jpg)
+3. Task screen. 
+![image003](https://user-images.githubusercontent.com/48275871/227628787-30f4842f-7bac-48da-b5cd-c49d09a061ab.jpg)        
+4. Daily quests and collectibles. 
+![image004](https://user-images.githubusercontent.com/48275871/227628816-1909a8a5-64dd-4154-967c-2ba9be590801.jpg)
+5. Unlocked eagle character. 
+![image005](https://user-images.githubusercontent.com/48275871/227628833-c7b0f17e-daf7-45a1-b00c-a8d2bccfbd97.jpg)
+6.Locked wolf character.
+![image006](https://user-images.githubusercontent.com/48275871/227628851-32030875-c4b5-4b88-9ce3-b2401f7d02c7.jpg)
  
 (Demo) After Cops&Robbers game, I moved onto another game project at this internship which is an educational coding game for kids. It is a tower defense game where player's can code towers to do better attacks. We managed to create a demo in little time we had left. Another team will continue development after us.
 My work as a programmer:
