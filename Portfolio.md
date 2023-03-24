@@ -73,7 +73,10 @@ Youtube showcase video links: https://www.youtube.com/watch?v=wxiT69sfPQI (newes
 https://youtu.be/_t0kPbKqzC0
 
 <img src="https://user-images.githubusercontent.com/48275871/227629807-232cae02-1825-4cd2-abaf-b95d156c91f5.png" width=50% height=50%> 
-<img src="https://user-images.githubusercontent.com/48275871/227629701-d650f1cd-58db-4839-803a-0266b68e95ab.png" width=100% height=100%> 
+<img src="https://user-images.githubusercontent.com/48275871/227629701-d650f1cd-58db-4839-803a-0266b68e95ab.png"> 
+
+![image012](https://user-images.githubusercontent.com/48275871/227631155-9d1689fe-d472-4645-88fd-0f698c2ad872.png)
+
 
 (soldier models are not mine)
  
