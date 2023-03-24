@@ -2,6 +2,7 @@
 About myself:
 I am a game programming student and finishing my studies in 5th year. I am most familiar with C#, but I have also studied other programming languages, which are listed in below. I prefer Unity over Unreal Engine. I have worked in XAMK Game Studios as an intern during 2021.
 GitHub link: https://github.com/VilleTamminen?tab=repositories
+
 ## School projects/courses:
 •	Realtime secure data transaction between Unity and Firebase with user authentication project
 •	Game data save and load (JSON and Binary) in Unity project
