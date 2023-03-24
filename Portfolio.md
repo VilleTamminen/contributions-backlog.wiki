@@ -4,26 +4,27 @@ I am a game programming student and finishing my studies in 5th year. I am most 
 GitHub link: https://github.com/VilleTamminen?tab=repositories
 
 ## School projects/courses:
-•	Realtime secure data transaction between Unity and Firebase with user authentication project
-•	Game data save and load (JSON and Binary) in Unity project
-•	Online services (Ads and IAPs) in Unity with Firebase project
-•	Game graphics and 3D modeling course (Blender, 3ds Max)
-•	User experience and UI planning course
-•	Quality assurance course
-•	Programming courses (C#, C++, Ruby, Python, Kotlin)
-•	Web basics courses (HTML, CSS, SQL, PHP, JavaScript, React)
-•	Object-oriented programming course
-•	Game programming patterns course
-•	Game engines courses (Unity, Unreal Engine 4)
-•	Game engine programming course
-•	Game data course
-•	Game testing basics course
-•	Mathematics and Physics courses
-•	Cyber security course
-•	Databases course
-•	Windows/Linux system course
-•	Professional English course
-•	Professional Swedish course
+* Realtime secure data transaction between Unity and Firebase with user authentication project
+* Game data save and load (JSON and Binary) in Unity project
+* Online services (Ads and IAPs) in Unity with Firebase project
+* Game graphics and 3D modeling course (Blender, 3ds Max)
+* User experience and UI planning course
+* Quality assurance course
+* Programming courses (C#, C++, Ruby, Python, Kotlin)
+* Web basics courses (HTML, CSS, SQL, PHP, JavaScript, React)
+* Object-oriented programming course
+* Game programming patterns course
+* Game engines courses (Unity, Unreal Engine 4)
+* Game engine programming course
+* Game data course
+* Game testing basics course
+* Mathematics and Physics courses
+* Cyber security course
+* Databases course
+* Windows/Linux system course
+* Professional English course
+* Professional Swedish course
+
 ## Thesis https://www.theseus.fi/handle/10024/782725
 During 2022 I wrote my thesis on how to make a combat hit detection system for 3D action role-playing games in Unity.
  
