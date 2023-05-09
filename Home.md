@@ -1,7 +1,7 @@
 # Ville Tamminen's portfolio (2018 - 2023)
 **About myself:**
-I am a game programming student and finishing my studies in 5th year. I am most familiar with C#, but I have also studied other programming languages, which are listed in below. I prefer Unity over Unreal Engine. I have worked in XAMK Game Studios as an intern during 2021.
-**GitHub link:** https://github.com/VilleTamminen?tab=repositories
+I am a game programmer and I have graduated from XAMK where I studies game programming. I am most familiar with C#, but I have also studied other programming languages, which are listed in below. I prefer Unity over Unreal Engine. I have worked in XAMK Game Studios as an intern during 2021.
+**GitHub repositories link:** https://github.com/VilleTamminen?tab=repositories
 
 ## School projects/courses:
 * Realtime secure data transaction between Unity and Firebase with user authentication project
@@ -30,7 +30,7 @@ During 2022 I wrote my thesis on how to make a combat hit detection system for 3
  
 ## Work experience:
 ### Unity programmer in Game Tech & Museums project. Client: Merikeskus Vellamo (2/2023 - 5/2023)
-I was a Unity programmer and my task was to create a interior design tool similar to Sims-games. User can add objects, and those objects can be moved, rotated and scaled. Includes a save system.
+I was a Unity programmer and my task was to create a interior design tool for workers in vellamo. It is similar to Sims-games. User can add objects, and those objects can be moved, rotated and scaled. Includes a save system and a tool for measuring distances in-game.
 
 <img src="https://github.com/VilleTamminen/contributions-backlog/assets/48275871/a103c3fd-2dd8-4b6e-8ad1-7c0bb97f94ab.png" width=49% height=49%>
 <img src="https://github.com/VilleTamminen/contributions-backlog/assets/48275871/d5c0b75a-7300-4051-9eb8-ac598fad6099.png" width=49% height=49%> 
