@@ -32,8 +32,8 @@ During 2022 I wrote my thesis on how to make a combat hit detection system for 3
 ### Unity programmer in Game Tech & Museums project. Client: Merikeskus Vellamo (2/2023 - 5/2023)
 I was a Unity programmer and my task was to create a interior design tool similar to Sims-games. User can add objects, and those objects can be moved, rotated and scaled. Includes a save system.
 
-<img src="https://github.com/VilleTamminen/contributions-backlog/assets/48275871/a103c3fd-2dd8-4b6e-8ad1-7c0bb97f94ab.png" width=40% height=70%>
-<img src="https://github.com/VilleTamminen/contributions-backlog/assets/48275871/d5c0b75a-7300-4051-9eb8-ac598fad6099.png" width=40% height=70%> 
+<img src="https://github.com/VilleTamminen/contributions-backlog/assets/48275871/a103c3fd-2dd8-4b6e-8ad1-7c0bb97f94ab.png" width=50% height=50%>
+<img src="https://github.com/VilleTamminen/contributions-backlog/assets/48275871/d5c0b75a-7300-4051-9eb8-ac598fad6099.png" width=50% height=50%> 
 
 ### Internship at Xamk Game Studios (5/2021 - 11/2021)
 **(Released)** I was a game programmer intern at Xamk Game Studios. I worked in a team of 7 creating an outdoor mobile game for kids. My job was to program game's functionality with C# and to assemble the game scripts, art and data together in Unity. The game is called Cops&Robbers and it encourages kids to do outdoor activities in Kotkansaari, Kotka. In the game players complete tasks, which awards them rewards. Rewards are also earned from daily quests. Rewards unlock new cute characters. The game can be found in Google Play Store.
