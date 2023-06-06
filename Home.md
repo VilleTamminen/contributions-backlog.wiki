@@ -1,6 +1,6 @@
 # Ville Tamminen's portfolio (2018 - 2023)
 **About myself:**
-I am a game programmer and I have graduated from XAMK where I studies game programming. I am most familiar with C#, but I have also studied other programming languages, which are listed in below. I prefer Unity over Unreal Engine. I have worked in XAMK Game Studios as an intern during 2021.
+I am a junior game programmer and I have graduated from XAMK where I studied game programming. I specialize in C# and Unity, but I have also studied other programming languages, which are listed in below. 
 **GitHub repositories link:** https://github.com/VilleTamminen?tab=repositories
 
 ## School projects/courses:
