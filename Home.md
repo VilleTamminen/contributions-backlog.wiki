@@ -30,7 +30,7 @@ During 2022 I wrote my thesis on how to make a combat hit detection system for 3
  
 ## Work experience:
 ### Unity programmer in Game Tech & Museums project. Client: Merikeskus Vellamo (2/2023 - 5/2023)
-I was a Unity programmer and my task was to create a interior design tool for workers in vellamo. It is similar to Sims-games. User can add objects, and those objects can be moved, rotated and scaled. Includes a save system and a tool for measuring distances in-game.
+I was a Unity programmer and my task was to create a interior design tool program for museum workers. It is similar to Sims-games. User can add objects, and those objects can be moved, rotated and scaled. Includes a save system and a tool for measuring distances in-game.
 
 <img src="https://github.com/VilleTamminen/contributions-backlog/assets/48275871/a103c3fd-2dd8-4b6e-8ad1-7c0bb97f94ab.png" width=49% height=49%>
 <img src="https://github.com/VilleTamminen/contributions-backlog/assets/48275871/d5c0b75a-7300-4051-9eb8-ac598fad6099.png" width=49% height=49%> 
