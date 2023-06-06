@@ -76,16 +76,7 @@ This was my first Game Jam. I was a C# Unity programmer. Team size was 8 and we 
 ![image010](https://user-images.githubusercontent.com/48275871/227629393-8873545d-9fc2-48da-ac02-a583d310f14f.png)
 
 ## Game Projects:
-**(Work in progress)** Development halted for over a 1 year since other work took my time. My current project is a 3D fighting game with a focus on fighting mechanics and AI behavior trees. Developed in Unity, C#. Includes Sims-like building system that allows placing enemies on build spots.
-GitHub link: https://github.com/VilleTamminen/action-RPG (only scripts)
-Youtube showcase video links: https://www.youtube.com/watch?v=wxiT69sfPQI (newest)
-https://youtu.be/_t0kPbKqzC0
 
-<img src="https://user-images.githubusercontent.com/48275871/227629807-232cae02-1825-4cd2-abaf-b95d156c91f5.png" width=50% height=50%> 
-<img src="https://user-images.githubusercontent.com/48275871/227629701-d650f1cd-58db-4839-803a-0266b68e95ab.png" width=30% height=30%> 
-
-(soldier models are not mine)
- 
 (2019-2020 discontinued) I have made an **Angry birds game** copy with C# on Unity in a team of 2. It has slingshot mechanism, different birds and 15+ levels. GitHub link: https://github.com/VilleTamminen/Angry-Birds
  
 ![image013](https://user-images.githubusercontent.com/48275871/227629884-43cb47f7-a65b-445f-9475-8f573b472c01.jpg) ![image014](https://user-images.githubusercontent.com/48275871/227629891-9d6464c2-ed5d-4a7f-b358-ef9a4e33ae97.jpg)
