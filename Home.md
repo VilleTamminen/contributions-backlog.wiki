@@ -49,8 +49,7 @@ My work as a programmer:
 •	other Unity C# code.
 
 **Code samples:**
-[Portfolio with code samples](https://portfolio.xamk.fi/view/view.php?id=74260)
-Github link: https://github.com/JaniRuots/CopsNRobbersAR  (ownership moved to school admin)
+[My code samples, repository belongs to school admin now and it is private.](https://portfolio.xamk.fi/view/view.php?id=74260)
                
 ![image001](https://user-images.githubusercontent.com/48275871/227628728-0bf0cb15-198e-4477-84e6-15554b597a05.jpg) ![image002](https://user-images.githubusercontent.com/48275871/227628761-53dbec95-b216-4ed0-a08b-8a9c9d5d3a9b.jpg) ![image003](https://user-images.githubusercontent.com/48275871/227628787-30f4842f-7bac-48da-b5cd-c49d09a061ab.jpg) ![image004](https://user-images.githubusercontent.com/48275871/227628816-1909a8a5-64dd-4154-967c-2ba9be590801.jpg) ![image005](https://user-images.githubusercontent.com/48275871/227628833-c7b0f17e-daf7-45a1-b00c-a8d2bccfbd97.jpg) ![image006](https://user-images.githubusercontent.com/48275871/227628851-32030875-c4b5-4b88-9ce3-b2401f7d02c7.jpg)
  
