@@ -44,12 +44,12 @@ I was a Unity programmer and my task was to create a interior design tool progra
 **Game's Google Play Store link:** https://play.google.com/store/apps/details?id=com.XamkGamePortfolio.CopsAndRobbers 
 
 My work as a programmer:
-•	Data handling (in-game tasks, location data, user data, rewards, other) in the game and uploading/downloading data from Firebase database.
-•	Daily quests.
-•	UI logic, menu system.
-•	Tutorial.
-•	Localization.
-•	other Unity C# code.
+* Data handling (in-game tasks, location data, user data, rewards, other) in the game and uploading/downloading data from Firebase database.
+* Daily quests.
+* UI logic, menu system.
+* Tutorial.
+* Localization.
+* Other Unity C# code.
 
 **Code samples:**
 [My code samples, repository belongs to school admin now and it is private.](https://portfolio.xamk.fi/view/view.php?id=74260)
@@ -57,10 +57,11 @@ My work as a programmer:
 ![image001](https://user-images.githubusercontent.com/48275871/227628728-0bf0cb15-198e-4477-84e6-15554b597a05.jpg) ![image002](https://user-images.githubusercontent.com/48275871/227628761-53dbec95-b216-4ed0-a08b-8a9c9d5d3a9b.jpg) ![image003](https://user-images.githubusercontent.com/48275871/227628787-30f4842f-7bac-48da-b5cd-c49d09a061ab.jpg) ![image004](https://user-images.githubusercontent.com/48275871/227628816-1909a8a5-64dd-4154-967c-2ba9be590801.jpg) ![image005](https://user-images.githubusercontent.com/48275871/227628833-c7b0f17e-daf7-45a1-b00c-a8d2bccfbd97.jpg) ![image006](https://user-images.githubusercontent.com/48275871/227628851-32030875-c4b5-4b88-9ce3-b2401f7d02c7.jpg)
  
 **(Demo)** After Cops&Robbers game, I moved onto another game project at this internship which is an educational coding game for kids. It is a tower defense game where player's can code towers to do better attacks. We managed to create a demo in little time we had left. Another team will continue development after us.
+
 My work as a programmer:
 * UI logic.
 * Interactive tutorial.
-* other C# code.
+* Other C# code.
  
 ![image007](https://user-images.githubusercontent.com/48275871/227629238-b25a72da-9395-4f6c-b478-ec13e0be6769.jpg)
 
