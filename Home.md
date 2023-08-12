@@ -58,9 +58,9 @@ My work as a programmer:
  
 **(Demo)** After Cops&Robbers game, I moved onto another game project at this internship which is an educational coding game for kids. It is a tower defense game where player's can code towers to do better attacks. We managed to create a demo in little time we had left. Another team will continue development after us.
 My work as a programmer:
-•	UI logic.
-•	Interactive tutorial.
-•	other c# code.
+* UI logic.
+* Interactive tutorial.
+* other C# code.
  
 ![image007](https://user-images.githubusercontent.com/48275871/227629238-b25a72da-9395-4f6c-b478-ec13e0be6769.jpg)
 
