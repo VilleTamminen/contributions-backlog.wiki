@@ -12,7 +12,7 @@ I am a junior game programmer and I have graduated from XAMK where I studied gam
 * User experience and UI planning course
 * Quality assurance course
 * **Programming courses** (C#, C++, Ruby, Python, Kotlin)
-* **Web basics courses** (HTML, CSS, SQL, PHP, JavaScript, React)
+* **Web basics courses** (HTML, CSS, SQL, JavaScript, Node.js, React)
 * Object-oriented programming course
 * Game programming patterns course
 * Game engines courses (Unity, Unreal Engine 4)
