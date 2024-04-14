@@ -29,6 +29,9 @@ I am a junior game programmer and I have graduated from XAMK where I studied gam
 ## Thesis https://www.theseus.fi/handle/10024/782725
 During 2022 I wrote my thesis on how to make a combat hit detection system for 3D action role-playing games in Unity.
  
+##LearnCode-course 2024 Spring:
+Completed course in web app development. I learned more about JavaScript, React, Node, SQl and Python. Made a small web app and hosted it in Cyclic: [Pixel-canvas app](https://frantic-coat-lamb.cyclic.app/)
+
 ## Work experience:
 ### Unity programmer in Game Tech & Museums project. Client: Merikeskus Vellamo (Practical training)(2/2023 - 5/2023)
 I was a Unity programmer and my task was to create a interior design tool program for museum workers. It is similar to Sims-games. User can add objects, and those objects can be moved, rotated and scaled. Includes a save system and a tool for measuring distances in-game.
