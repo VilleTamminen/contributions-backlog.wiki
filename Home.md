@@ -30,7 +30,7 @@ I am a junior game programmer and I have graduated from XAMK where I studied gam
 During 2022 I wrote my thesis on how to make a combat hit detection system for 3D action role-playing games in Unity.
  
 ## LearnCode-course 2024 Spring:
-Completed course in web app development. I learned more about JavaScript, React, Node, SQl and Python. Made a small web app and hosted it in Cyclic: [Pixel-canvas app](https://frantic-coat-lamb.cyclic.app/)
+Completed course in web app development. I learned more about JavaScript, React, Node, SQl and Python. I made a small web app project in **10 days** and hosted it in Cyclic: [Pixel-canvas app](https://frantic-coat-lamb.cyclic.app/)
 
 ## Work experience:
 ### Unity programmer in Game Tech & Museums project. Client: Merikeskus Vellamo (Practical training)(2/2023 - 5/2023)
